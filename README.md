@@ -1,38 +1,89 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Dominik Medecki Portfolio Banner">
+  <img src="./assets/header.svg" width="100%" alt="Dominik Medecki — Computer Science, Programming and Cybersecurity">
 </div>
 
 <p align="center">
-  <a href="YOUR_GITHUB_URL">
-    <img src="./assets/github.svg">
+  <a href="https://github.com/DominikMedecki">
+    <img src="./assets/github.svg" alt="GitHub">
   </a>
-  <a href="YOUR_LINKEDIN_URL">
-    <img src="./assets/linkedin.svg">
+  <a href="https://www.linkedin.com/in/dominik-medecki-a39802207/">
+    <img src="./assets/linkedin.svg" alt="LinkedIn">
   </a>
-  <a href="YOUR_TRYHACKME_URL">
-    <img src="./assets/tryhackme.svg">
+  <a href="https://tryhackme.com/p/NeeedHD">
+    <img src="./assets/tryhackme.svg" alt="TryHackMe">
   </a>
 </p>
 
-</div>
+<p align="center">
+  Computer Science for Games graduate · IT Support · Cybersecurity · Python
+</p>
 
 ---
 
 <img src="./assets/about.svg" width="100%" alt="About Me">
 
-My name is Dominik, and I've been passionate about computer science and technology for as long as I can remember. From troubleshooting my PlayStation 2 as a child and fixing faulty cables to writing my first Python program at 15, I've always been fascinated by how things work and how to make them work better.
+I'm Dominik Medecki, a Computer Science for Games graduate from the University of Brighton, currently based in Poland and developing a career in IT support and cybersecurity.
 
-My journey began with studying computer science, where my first Python project was a speed-camera application designed to capture vehicle registration plates and identify drivers exceeding the speed limit. I later continued studying IT at college before pursuing a degree in Games Development, combining my interest in programming with my lifelong passion for gaming. Since then, I've worked on projects ranging from small programming experiments to larger game development projects, several of which are showcased in this portfolio.
+My interest in technology began with troubleshooting computers and games consoles and writing my first Python programs. My degree gave me a foundation in software development and problem-solving, which I now apply to practical IT administration, hardware diagnostics and defensive cybersecurity projects.
 
-Today, I'm working towards a career in military cybersecurity, with a particular interest in understanding vulnerabilities, exploiting systems and developing the skills needed to identify and address security weaknesses. I believe the curiosity that originally drew me towards understanding game mechanics and exploiting systems can be applied to the wider world of cybersecurity.
+I enjoy investigating technical problems, isolating their causes and documenting the steps I take to resolve them. Outside technology, I practise Brazilian Jiu-Jitsu, where patience, adaptability and persistence are equally important.
 
-I enjoy programming most when faced with a problem that requires patience, logical thinking, and persistence. I often compare this to Brazilian Jiu-Jitsu: you're placed in a difficult position, and through analysing the situation, adapting and working through different steps, you find a solution. That's the same mindset I bring to programming and learning new technologies.
-
-I'm currently focused on strengthening my Python and C++ skills, expanding my cybersecurity knowledge, and developing my own virtual home lab to gain more practical experience.
+**Current focus:** Python automation, Windows troubleshooting, networking fundamentals and developing a virtual home lab.
 
 ---
 
 <div align="center">
-  <img src="./assets/technical-skills.svg" width="100%">
+  <img src="./assets/technical-skills.svg" width="100%" alt="Technical skills and areas of learning">
 </div>
 
+| Area | Practical experience |
+|---|---|
+| IT support | PC hardware diagnostics, component replacement and BIOS verification |
+| Windows | Operating system installation, boot recovery, storage management and disk partitioning |
+| Python | Functions, data structures, validation, exception handling and file processing |
+| Networking | IPv4 addressing, asset records and network fundamentals |
+| Cybersecurity | Educational password assessment, authentication log analysis and firewall simulation |
+| Development tools | Git, GitHub and Visual Studio Code |
+
+---
+
+## 03 / Featured projects
+
+| Portfolio | What it demonstrates |
+|---|---|
+| [Python – IT & Cybersecurity](https://github.com/DominikMedecki/Python) | Five practical Python applications with structured learning notes, execution instructions and development documentation. |
+| [PC Troubleshooting](https://github.com/DominikMedecki/PC-Troubleshooting) | Real-world hardware and Windows investigations, including diagnostics, practical fixes and verification. |
+
+### Python highlights
+
+- [Firewall Simulation](https://github.com/DominikMedecki/Python/tree/main/03-python-functions-and-modules/projects/01-firewall-simulation) — reusable functions, fictional policy decisions and activity reporting.
+- [Network Log Analyser](https://github.com/DominikMedecki/Python/tree/main/02-python-logic-and-data-structures/projects/02-network-log-analyser) — offline authentication event analysis and reporting.
+- [Network Device Inventory](https://github.com/DominikMedecki/Python/tree/main/02-python-logic-and-data-structures/projects/01-network-device-inventory) — structured asset records and IPv4 validation.
+
+### IT support case studies
+
+- [PSU Failure Diagnosis and Replacement](https://github.com/DominikMedecki/PC-Troubleshooting/tree/main/01-Hardware-Troubleshooting/01-PSU-Failure) — systematic power-on fault diagnosis and component substitution.
+- [RAM Detection and DIMM Slot Diagnostics](https://github.com/DominikMedecki/PC-Troubleshooting/tree/main/01-Hardware-Troubleshooting/02-RAM-Diagnostics) — memory isolation and a working dual-channel configuration.
+- [Windows Boot Failure and SSD Replacement](https://github.com/DominikMedecki/PC-Troubleshooting/tree/main/02-Windows-Boot-Problems) — SSD replacement, Windows deployment and storage recovery.
+
+---
+
+## 04 / Education and professional development
+
+- **Computer Science for Games** — University of Brighton.
+- **Google Cybersecurity Professional Certificate**.
+- **TryHackMe** — ongoing practical cybersecurity training, with over 500 rooms completed.
+
+## 05 / Currently learning
+
+- Python modules, persistent storage and IT automation.
+- Windows administration and system diagnostics.
+- Virtualisation and home lab configuration.
+- Defensive cybersecurity and network monitoring fundamentals.
+
+I'm interested in entry-level IT support, helpdesk and cybersecurity opportunities where I can apply my technical skills and continue developing professionally.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/dominik-medecki-a39802207/">LinkedIn</a> ·
+  <a href="https://tryhackme.com/p/NeeedHD">TryHackMe</a>
+</p>
