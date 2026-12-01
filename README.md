@@ -43,6 +43,11 @@ I enjoy investigating technical problems, isolating their causes and documenting
 | Cybersecurity | Educational password assessment, authentication log analysis and firewall simulation |
 | Development tools | Git, GitHub and Visual Studio Code |
 
+
+<img src="./assets/languages-technologies.svg" width="100%" alt="Languages and Technologies">
+
+<img src="./assets/technology-stack.svg" width="100%" alt="Programming languages: Python, C++, C#, JavaScript and PHP. Tools and areas of interest: Git and GitHub, Linux, Nmap, Unreal Engine, Unity and networking.">
+
 ---
 
 <img src="./assets/featured-projects.svg" width="100%" alt="Featured Projects">
