@@ -32,9 +32,7 @@ I enjoy investigating technical problems, isolating their causes and documenting
 
 ---
 
-<div align="center">
-  <img src="./assets/technical-skills.svg" width="100%" alt="Technical skills and areas of learning">
-</div>
+<img src="./assets/technical-skills.svg" width="100%" alt="Technical Skills">
 
 | Area | Practical experience |
 |---|---|
@@ -47,20 +45,20 @@ I enjoy investigating technical problems, isolating their causes and documenting
 
 ---
 
-## 03 / Featured projects
+<img src="./assets/featured-projects.svg" width="100%" alt="Featured Projects">
 
 | Portfolio | What it demonstrates |
 |---|---|
 | [Python – IT & Cybersecurity](https://github.com/DominikMedecki/Python) | Five practical Python applications with structured learning notes, execution instructions and development documentation. |
 | [PC Troubleshooting](https://github.com/DominikMedecki/PC-Troubleshooting) | Real-world hardware and Windows investigations, including diagnostics, practical fixes and verification. |
 
-### Python highlights
+<img src="./assets/python-highlights.svg" width="100%" alt="Python Highlights">
 
 - [Firewall Simulation](https://github.com/DominikMedecki/Python/tree/main/03-python-functions-and-modules/projects/01-firewall-simulation) — reusable functions, fictional policy decisions and activity reporting.
 - [Network Log Analyser](https://github.com/DominikMedecki/Python/tree/main/02-python-logic-and-data-structures/projects/02-network-log-analyser) — offline authentication event analysis and reporting.
 - [Network Device Inventory](https://github.com/DominikMedecki/Python/tree/main/02-python-logic-and-data-structures/projects/01-network-device-inventory) — structured asset records and IPv4 validation.
 
-### IT support case studies
+<img src="./assets/it-support-case-studies.svg" width="100%" alt="IT Support Case Studies">
 
 - [PSU Failure Diagnosis and Replacement](https://github.com/DominikMedecki/PC-Troubleshooting/tree/main/01-Hardware-Troubleshooting/01-PSU-Failure) — systematic power-on fault diagnosis and component substitution.
 - [RAM Detection and DIMM Slot Diagnostics](https://github.com/DominikMedecki/PC-Troubleshooting/tree/main/01-Hardware-Troubleshooting/02-RAM-Diagnostics) — memory isolation and a working dual-channel configuration.
@@ -68,13 +66,13 @@ I enjoy investigating technical problems, isolating their causes and documenting
 
 ---
 
-## 04 / Education and professional development
+<img src="./assets/education.svg" width="100%" alt="Education and Professional Development">
 
 - **Computer Science for Games** — University of Brighton.
 - **Google Cybersecurity Professional Certificate**.
 - **TryHackMe** — ongoing practical cybersecurity training, with over 500 rooms completed.
 
-## 05 / Currently learning
+<img src="./assets/currently-learning.svg" width="100%" alt="Currently Learning">
 
 - Python modules, persistent storage and IT automation.
 - Windows administration and system diagnostics.
