@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210">
+  <rect width="1000" height="210" rx="8" fill="#111820"/>
+  <rect x="1" y="1" width="998" height="208" rx="8" fill="none" stroke="#263746"/>
+  <text x="30" y="28" fill="#8093A3" font-family="monospace" font-size="13">PROGRAMMING LANGUAGES</text>
+  <rect x="30.00" y="43" width="178.40" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="119.20" y="70" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">Python</text>
+  <rect x="220.40" y="43" width="178.40" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="309.60" y="70" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">C++</text>
+  <rect x="410.80" y="43" width="178.40" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="500.00" y="70" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">C#</text>
+  <rect x="601.20" y="43" width="178.40" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="690.40" y="70" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">JavaScript</text>
+  <rect x="791.60" y="43" width="178.40" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="880.80" y="70" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">PHP</text>
+  <text x="30" y="117" fill="#8093A3" font-family="monospace" font-size="13">TOOLS &amp; AREAS OF INTEREST</text>
+  <rect x="30.00" y="132" width="146.67" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="103.33" y="159" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">Git &amp; GitHub</text>
+  <rect x="188.67" y="132" width="146.67" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="262.00" y="159" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">Linux</text>
+  <rect x="347.33" y="132" width="146.67" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="420.67" y="159" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">Nmap</text>
+  <rect x="506.00" y="132" width="146.67" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="579.33" y="159" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">Unreal Engine</text>
+  <rect x="664.67" y="132" width="146.67" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="738.00" y="159" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">Unity</text>
+  <rect x="823.33" y="132" width="146.67" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="896.67" y="159" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">Networking</text>
+  <text x="30" y="195" fill="#8093A3" font-family="Arial,sans-serif" font-size="12">Areas of experience and ongoing learning.</text>
+</svg>
