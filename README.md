@@ -54,7 +54,7 @@ I enjoy investigating technical problems, isolating their causes and documenting
 
 | Portfolio | What it demonstrates |
 |---|---|
-| [Python – IT & Cybersecurity](https://github.com/DominikMedecki/Python) | Five practical Python applications with structured learning notes, execution instructions and development documentation. |
+| [Python – IT & Cybersecurity](https://github.com/DominikMedecki/Python) | Seven practical Python applications with structured learning notes, execution instructions and development documentation. |
 | [PC Troubleshooting](https://github.com/DominikMedecki/PC-Troubleshooting) | Real-world hardware and Windows investigations, including diagnostics, practical fixes and verification. |
 
 <img src="./assets/python-highlights.svg" width="100%" alt="Python Highlights">
