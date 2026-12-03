@@ -4,6 +4,9 @@
   <text x="30" y="28" fill="#8093A3" font-family="monospace" font-size="13">PROGRAMMING LANGUAGE</text>
   <rect x="30.00" y="43" width="178.40" height="44" rx="7" fill="#17232D" stroke="#315044"/>
   <text x="119.20" y="70" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">Python</text>
+  <text x="244" y="28" fill="#8093A3" font-family="monospace" font-size="13">WEB DEVELOPMENT</text>
+  <rect x="244" y="43" width="178" height="44" rx="7" fill="#17232D" stroke="#315044"/>
+  <text x="333" y="70" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">HTML</text>
   <text x="30" y="117" fill="#8093A3" font-family="monospace" font-size="13">TOOLS &amp; AREAS OF INTEREST</text>
   <rect x="30.00" y="132" width="146.67" height="44" rx="7" fill="#17232D" stroke="#315044"/>
   <text x="103.33" y="159" fill="#F1F5F9" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">Git &amp; GitHub</text>
