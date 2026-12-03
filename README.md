@@ -38,7 +38,7 @@ I enjoy investigating technical problems, isolating their causes and documenting
 |---|---|
 | IT support | PC hardware diagnostics, component replacement and BIOS verification |
 | Windows | Operating system installation, boot recovery, storage management and disk partitioning |
-| Python | Functions, data structures, validation, exception handling and file processing |
+| Python | Classes, methods, functions, data structures, validation, exception handling and file processing |
 | Networking | IPv4 addressing, asset records and network fundamentals |
 | Cybersecurity | Educational password assessment, authentication log analysis and firewall simulation |
 | Development tools | Git, GitHub and Visual Studio Code |
@@ -54,20 +54,18 @@ I enjoy investigating technical problems, isolating their causes and documenting
 
 | Portfolio | What it demonstrates |
 |---|---|
-| [Python – IT & Cybersecurity](https://github.com/DominikMedecki/Python) | Nine Python projects with structured learning notes, execution instructions and development documentation. |
+| [Python – IT & Cybersecurity](https://github.com/DominikMedecki/Python) | Ten Python projects with structured learning notes, execution instructions and development documentation. |
 | [PC Troubleshooting](https://github.com/DominikMedecki/PC-Troubleshooting) | Real-world hardware and Windows investigations, including diagnostics, practical fixes and verification. |
 
 <img src="./assets/python-highlights.svg" width="100%" alt="Python Highlights">
 
-- [Automated File Backup Tool](https://github.com/DominikMedecki/Python/blob/main/04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) — File management, temporary directories, logging and functional testing.
+- [Dungeon Crawler](https://github.com/DominikMedecki/Python/blob/main/05-object-oriented-programming/projects/01-dungeon-crawler/README.md) — Object-oriented programming, game state, random encounters and functional testing.
+- [Automated File Backup Tool](https://github.com/DominikMedecki/Python/blob/main/04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) — Timestamped backups, file statistics, JSON history, logging and regression testing.
 - [IT Helpdesk Ticket System](https://github.com/DominikMedecki/Python/blob/main/04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md) — CRUD, reusable functions, JSON persistence and functional testing.
 - [Firewall Simulation](https://github.com/DominikMedecki/Python/blob/main/03-python-functions-and-modules/projects/01-firewall-simulation/README.md) — Reusable functions, simulated policy decisions, activity reporting.
 - [Network Log Analyser](https://github.com/DominikMedecki/Python/blob/main/02-python-logic-and-data-structures/projects/02-network-log-analyser/README.md) — Authentication log analysis, file handling, reporting.
 - [Network Device Inventory](https://github.com/DominikMedecki/Python/blob/main/02-python-logic-and-data-structures/projects/01-network-device-inventory/README.md) — Asset records, IPv4 validation, data structures.
-- [Password Security Auditor](https://github.com/DominikMedecki/Python/blob/main/01-python-fundamentals/projects/02-password-security-auditor/README.md) — Password complexity, string processing, Boolean logic.
-- [Port Inventory Analyser](https://github.com/DominikMedecki/Python/blob/main/04-python-file-handling-and-networking/projects/01-port-scanner/README.md) — CSV inventory validation and reporting.
 - [Password Strength Checker](https://github.com/DominikMedecki/Python/blob/main/04-python-file-handling-and-networking/projects/02-password-strength-checker/README.md) — Streamlit, third-party modules and secure password generation.
-- [Personal Finance Calculator](https://github.com/DominikMedecki/Python/blob/main/01-python-fundamentals/projects/01-personal-finance-calculator/README.md) — Calculations, validation, conditional logic.
 
 <img src="./assets/it-support-case-studies.svg" width="100%" alt="IT Support Case Studies">
 
