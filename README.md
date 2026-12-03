@@ -46,7 +46,7 @@ I enjoy investigating technical problems, isolating their causes and documenting
 
 <img src="./assets/languages-technologies.svg" width="100%" alt="Python and Technologies">
 
-<img src="./assets/technology-stack.svg" width="100%" alt="Programming language: Python. Web development: HTML. Tools and areas of interest: Git and GitHub, Linux, Nmap, Unreal Engine, Unity and networking. TryHackMe labs: Web security labs — Nmap service discovery, browser developer tools and HTTP requests with curl. SOC investigations — SIEM alert triage, IP reputation checks with IP Hunter, incident escalation and firewall blocking.">
+<img src="./assets/technology-stack.svg" width="100%" alt="Programming language: Python. Web development: HTML. Tools and areas of interest: Git and GitHub, Linux, Nmap, Unreal Engine, Unity and networking.">
 
 ---
 
