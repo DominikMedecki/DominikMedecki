@@ -59,7 +59,7 @@ I enjoy investigating technical problems, isolating their causes and documenting
 
 <img src="./assets/python-highlights.svg" width="100%" alt="Python Highlights">
 
-- [Dungeon Crawler](https://github.com/DominikMedecki/Python/blob/main/05-object-oriented-programming/projects/01-dungeon-crawler/README.md) — Object-oriented programming, game state, random encounters and functional testing.
+- [Dungeon Crawler](https://github.com/DominikMedecki/Python/blob/main/05-object-oriented-programming/projects/01-dungeon-crawler/README.md) — Pygame graphical dungeon, object-oriented programming, collision detection, enemy AI and 21 functional tests.
 - [Automated File Backup Tool](https://github.com/DominikMedecki/Python/blob/main/04-python-file-handling-and-networking/projects/04-automated-file-backup-tool/README.md) — Timestamped backups, file statistics, JSON history, logging and regression testing.
 - [IT Helpdesk Ticket System](https://github.com/DominikMedecki/Python/blob/main/04-python-file-handling-and-networking/projects/03-it-helpdesk-ticket-system/README.md) — CRUD, reusable functions, JSON persistence and functional testing.
 - [Firewall Simulation](https://github.com/DominikMedecki/Python/blob/main/03-python-functions-and-modules/projects/01-firewall-simulation/README.md) — Reusable functions, simulated policy decisions, activity reporting.
